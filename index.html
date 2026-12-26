@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14100d">
+<title>Spice Courtyard — Restaurant Website Template</title>
+<meta name="description" content="Customizable standard restaurant website template with live colours, menu search, and WhatsApp ordering preview.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;700&family=Anek+Telugu:wght@500&family=Gloock&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="ended" class="ended" hidden>
+  <h1>This sample has ended</h1>
+  <p>Ask the person who sent you this link for a new one.</p>
+</div>
+
+<div id="site">
+<p class="ribbon" id="ribbon" hidden></p>
+
+<header class="top">
+  <a class="brand" href="#home"><strong data-t="name"></strong><span data-t="localName"></span></a>
+  <nav aria-label="Main">
+    <a href="#favourites">Highlights</a>
+    <a href="#menu">Menu</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <div class="top-actions">
+    <button type="button" class="btn ghost small" id="customBtn" data-sample>Customize</button>
+    <a class="btn small" data-whatsapp>Contact us</a>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <picture>
+      <source media="(max-width: 760px)" id="heroPhone">
+      <img id="heroImg" alt="" fetchpriority="high">
+    </picture>
+    <div class="hero-copy">
+      <p class="status" id="status"><i></i><span>Checking hours</span></p>
+      <h1 id="headline"></h1>
+      <p class="lead" data-t="lead"></p>
+      <div class="actions">
+        <a class="tile" href="#menu"><span><b>See the menu</b><small id="dishCount">Prices on every dish</small></span><i aria-hidden="true">↓</i></a>
+        <button type="button" class="tile ghost" id="heroCustomBtn" data-sample><span><b>Try your name &amp; colours</b><small>Live template preview</small></span><i aria-hidden="true">✎</i></button>
+      </div>
+    </div>
+    <p class="photo-note" data-sample>Sample photo — swap with yours</p>
+  </section>
+
+  <section class="favs" id="favourites">
+    <div class="wrap">
+      <h2>Popular dishes on the menu</h2>
+      <p class="sub">Showcase your best-selling items here with photos. Swipe and add to test WhatsApp ordering.</p>
+      <ul class="rail" id="rail"></ul>
+    </div>
+  </section>
+
+  <section class="ways" id="ways">
+    <div class="wrap">
+      <h2>Three ways guests can order</h2>
+      <ol class="waylist">
+        <li><h3>Dine in</h3><p>Share your exact address, timings, and Google Maps link for walk-in guests.</p><a class="btn" data-directions>Open Maps</a></li>
+        <li><h3>Take away</h3><p>Guests pick dishes here, review the estimate, and send it straight to your WhatsApp.</p><a class="btn" href="#menu">Try an order</a></li>
+        <li><h3>Delivery</h3><p>Let customers contact you on WhatsApp or call to confirm delivery in their area.</p><a class="btn" data-whatsapp>Contact us</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <h2>The menu</h2>
+      <div class="tools">
+        <label class="search"><span class="sr">Search dishes</span><input id="search" type="search" placeholder="Search: prawns, paneer, naan" autocomplete="off"></label>
+        <button type="button" class="toggle" id="veg" aria-pressed="false"><i class="mark veg"></i>Veg only</button>
+      </div>
+      <div class="chips" id="chips" role="tablist" aria-label="Menu sections"></div>
+      <div class="board" id="board">
+        <figure class="board-photo"><img id="catPhoto" alt="" loading="lazy"><figcaption data-sample>Sample photo — replace with yours</figcaption></figure>
+        <ul id="list" aria-live="polite"></ul>
+      </div>
+      <p class="fine" data-t="priceNote"></p>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="wrap split">
+      <div>
+        <h2>Ordering takes a minute</h2>
+        <ol class="steps">
+          <li><b>Pick your dishes</b><span>Tap Add on anything in the demo menu.</span></li>
+          <li><b>Check the slip</b><span>See each dish, quantity, and estimated total.</span></li>
+          <li><b>Send a test message</b><span>WhatsApp opens with the test order typed for our setup number.</span></li>
+        </ol>
+      </div>
+      <div class="party">
+        <h2>Want this for your restaurant?</h2>
+        <p>Contact us on WhatsApp to integrate your own WhatsApp number, real menu, photos, and Google Maps location.</p>
+        <a class="btn" id="party" target="_blank" rel="noopener">Contact us on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <div class="wrap">
+      <h2>Make it yours</h2>
+      <p class="sub">This template adapts to any restaurant style — switch colour themes in Customize or send us your details to launch.</p>
+      <div class="row">
+        <button type="button" class="btn" id="galleryCustomBtn" data-sample>Try colour themes</button>
+        <a class="btn ghost" data-whatsapp>Contact us on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2>Common questions</h2>
+      <details><summary>How does WhatsApp ordering work?</summary><p>In this demo, clicking Send sends a clearly marked test message to our setup number (77807 81967) so you can test the flow. On your live website, every order goes directly to your restaurant's own WhatsApp number.</p></details>
+      <details><summary>Can we change the colours and text?</summary><p>Yes! Tap Customize at the top to test different colour palettes, your restaurant name, area, and tagline live right in the browser.</p></details>
+      <details><summary>Is there a Veg-only filter and search?</summary><p>Yes. Guests can search dishes instantly or toggle Veg only to browse vegetarian items.</p></details>
+      <details><summary>How do we replace the sample map and photos?</summary><p>Share your restaurant's photos, menu, hours, address, and Google Maps link with us and we'll configure everything in one file before publishing.</p></details>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap split">
+      <div>
+        <h2>Your location goes here</h2>
+        <address data-t="address"></address>
+        <dl>
+          <div><dt>Open</dt><dd><span data-t="hours"></span>, every day (editable)</dd></div>
+          <div><dt>Setup</dt><dd><a data-call data-t="phoneText"></a> (test &amp; WhatsApp setup)</dd></div>
+        </dl>
+        <div class="row">
+          <a class="btn" data-directions>Generic Maps link</a>
+          <button type="button" class="btn ghost" id="copy">Copy address</button>
+          <a class="btn ghost" data-whatsapp>Contact us to integrate</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe id="map" title="Generic sample map preview" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong data-t="name"></strong>, <span data-t="place"></span></p>
+  <p data-sample>Standard demo template by Suronar. Test orders and inquiries go to 77807 81967 for WhatsApp integration.</p>
+</footer>
+
+<div class="dock">
+  <a class="side" data-call>Call</a>
+  <a class="side" data-whatsapp>Contact</a>
+  <button type="button" class="orb" id="trayBtn"><strong id="trayLabel">Menu</strong><small id="trayTotal"></small><span id="trayCount" hidden></span></button>
+  <a class="side" data-directions>Map</a>
+  <a class="side" href="#home">Top</a>
+</div>
+
+<dialog id="order" aria-labelledby="orderTitle">
+  <div class="sheet">
+    <div class="sheet-head"><h2 id="orderTitle">Your test order</h2><button type="button" class="x" id="close" aria-label="Close">×</button></div>
+    <ul id="lines"></ul>
+    <p class="total"><span>Estimate</span><strong id="sum"></strong></p>
+    <fieldset>
+      <legend>How will you have it?</legend>
+      <label><input type="radio" name="mode" value="Takeaway" checked><span>Takeaway</span></label>
+      <label><input type="radio" name="mode" value="Dine-in"><span>Dine-in</span></label>
+      <label><input type="radio" name="mode" value="Delivery"><span>Delivery</span></label>
+    </fieldset>
+    <label class="field">Your name<input id="name" maxlength="40" autocomplete="name" placeholder="Optional"></label>
+    <a class="btn wide" id="send" target="_blank" rel="noopener">Send test order on WhatsApp</a>
+    <p class="fine" id="sendNote"></p>
+  </div>
+</dialog>
+
+<dialog id="customizer" aria-labelledby="customTitle">
+  <div class="sheet">
+    <div class="sheet-head"><h2 id="customTitle">Customize demo</h2><button type="button" class="x" id="closeCustom" aria-label="Close">×</button></div>
+    <p class="fine custom-intro">Try your restaurant's details and colours live. Changes stay in this browser preview only.</p>
+    <label class="field">Restaurant name<input id="optName" maxlength="40" placeholder="Your restaurant name"></label>
+    <label class="field">Area &amp; city<input id="optPlace" maxlength="50" placeholder="Your Area, Your City"></label>
+    <label class="field">Hero tagline<input id="optLead" maxlength="120" placeholder="Short description for your restaurant"></label>
+    <div class="swatches-wrap">
+      <span class="swatch-label">Colour theme</span>
+      <div class="swatches" id="swatches"></div>
+    </div>
+    <div class="custom-actions">
+      <a class="btn wide" id="customWhatsapp" target="_blank" rel="noopener">Contact us to integrate WhatsApp</a>
+      <button type="button" class="btn ghost wide" id="resetDemo">Reset to default demo</button>
+    </div>
+  </div>
+</dialog>
+
+<p class="toast" id="toast" role="status"></p>
+</div>
+
+<script src="shop.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
